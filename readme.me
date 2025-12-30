@@ -1,1 +1,16 @@
+Steps to run
+
+1. Clone the repo in desired editor(eg. pycharm)
+2. pip install flask
+3. Right-click main.py -> Click Run 'main'
+4. Copy the link from the terminal and paste in the browser ( eg. Running on http://127.0.0.1:5000/)
+
+To check different results in browser:
+* Get all logs - http://127.0.0.1:5000/logs
+* Filter by level - http://127.0.0.1:5000/logs?level=ERROR, http://127.0.0.1:5000/logs?level=WARNING
+* Filter by component - http://127.0.0.1:5000/logs?component=UserAuth
+* Statistics - http://127.0.0.1:5000/logs/stats
+* Single log -> Copy any log_id from /logs response(Get all logs) -> http://127.0.0.1:5000/logs/<log_id>
+
+
 
